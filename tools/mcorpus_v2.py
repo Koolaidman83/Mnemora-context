@@ -244,10 +244,10 @@ def discovery():
         "## Documents",
         ""
     ]
-    raw = (
-        "https://raw.githubusercontent.com/"
-        "Koolaidman83/Mnemora-context/editor-test/"
+    publication = json.loads(
+        (ROOT / "publication.json").read_text()
     )
+    raw = publication["transports"]["github_raw"]["base_url"]
 
     from urllib.parse import quote
 

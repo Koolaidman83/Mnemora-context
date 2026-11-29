@@ -2,7 +2,8 @@
 import argparse,json,re,subprocess,sys,shutil
 from pathlib import Path
 R=Path(__file__).resolve().parents[1]
-BASE='https://mnemora-context.netlify.app/'
+PUBLICATION = json.loads((R/'publication.json').read_text())
+BASE = PUBLICATION['transports']['github_raw']['base_url']
 def git(*a): subprocess.run(['git','--no-pager','-C',str(R),*a],check=True)
 LEGACY_IDS = {'index': 'knowledge/README.md', 'nursing.study': 'knowledge/nursing/study-architecture.md', 'nursing.ob_peds_ontology': 'knowledge/nursing/ob-peds-nclex-ontology.md', 'nursing.assessment': 'knowledge/nursing/assessment-patterns.md', 'ems.workflow': 'knowledge/ems/workflow-architecture.md', 'clinicals.competencies': 'knowledge/clinicals/competency-mapping.md', 'mathematics.learning': 'knowledge/mathematics/learning-architecture.md', 'engineering.learning': 'knowledge/engineering/learning-architecture.md', 'interoperability.provenance': 'knowledge/interoperability/source-provenance.md', 'llms': 'llms.txt', 'llms.full': 'llms-full.txt'}
 
@@ -30,7 +31,7 @@ def registry(write=False):
   content=f.read_text(encoding='utf-8')
   if f.suffix.lower()=='.json':
    json.loads(content)
-  if re.search(r'-----BEGIN [A-Z ]*PRIVATE KEY-----|\\bsk-(?:proj-)?[A-Za-z0-9_-]{20,}|\\bghp_[A-Za-z0-9]{20,}',content):
+  if re.search(r'-----BEGIN [A-Z ]*PRIVATE KEY-----|\bsk-(?:proj-)?[A-Za-z0-9_-]{20,}|\bghp_[A-Za-z0-9]{20,}',content):
    raise ValueError(f'Possible credential: {rel}')
   d=dict(old.get(rel,{}))
   legacy=next((k for k,v in aliases.items() if v==rel),None)
