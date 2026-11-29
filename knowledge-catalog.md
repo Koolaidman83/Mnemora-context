@@ -24,5 +24,6 @@ Generated from the canonical public registry.
 - [OB + Peds Final Exam NCLEX Study Guide Ontology](https://raw.githubusercontent.com/Koolaidman83/Mnemora-context/editor-test/knowledge/nursing/ob-peds-nclex-ontology.md)
 - [Prehospital Clinical Bridging](https://raw.githubusercontent.com/Koolaidman83/Mnemora-context/editor-test/knowledge/nursing/prehospital-clinical-bridging.md)
 - [Study Architecture](https://raw.githubusercontent.com/Koolaidman83/Mnemora-context/editor-test/knowledge/nursing/study-architecture.md)
+- [Ontology For Nursing 4 Final Exam D3996Abd6159](https://raw.githubusercontent.com/Koolaidman83/Mnemora-context/editor-test/knowledge/y/ontology-for-nursing-4-final-exam-d3996abd6159.md)
 - [AI & Memory](https://raw.githubusercontent.com/Koolaidman83/Mnemora-context/editor-test/llms-full.txt)
 - [AI Index](https://raw.githubusercontent.com/Koolaidman83/Mnemora-context/editor-test/llms.txt)

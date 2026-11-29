@@ -10,7 +10,7 @@
       "id": "index",
       "category": "knowledge",
       "visibility": "public",
-      "sha256": "7999ebfe114b865269a015bcaf3b9505a1fc5eaff8f43ee7a27a034a14dc6af8"
+      "sha256": "a5c4dab9f7f76474cb438454a8924ad7391ef3b29a884d13285ae626119e6c84"
     },
     {
       "title": "Clinical",
@@ -203,6 +203,16 @@
       "sha256": "d195a4912faf736d773c105ee386604c5e899d2d34698443f6b3997c1054a5bf"
     },
     {
+      "id": "doc.fcae2b20361215a24a66e531",
+      "path": "knowledge/y/ontology-for-nursing-4-final-exam-d3996abd6159.md",
+      "title": "Ontology For Nursing 4 Final Exam D3996Abd6159",
+      "description": "Public knowledge document",
+      "category": "knowledge/y",
+      "visibility": "public",
+      "url": "https://mnemora-context.netlify.app/knowledge/y/ontology-for-nursing-4-final-exam-d3996abd6159.md",
+      "sha256": "d3996abd6159705c724549d469a8d38128d9c7c5bd2a30ac234926e4aa8d9dc0"
+    },
+    {
       "title": "AI & Memory",
       "path": "llms-full.txt",
       "description": "Mnemora architecture",
@@ -220,7 +230,7 @@
       "id": "llms",
       "category": ".",
       "visibility": "public",
-      "sha256": "532d15d33c67a79affa1c53a60357b1cc5a0f9c8ae6b4d572f59ed5c0804b1db"
+      "sha256": "69b1bc8c67d3e984a5e32545e349db9f7a24c552fb4bde2fdcb15416f38352a2"
     }
   ]
 }
