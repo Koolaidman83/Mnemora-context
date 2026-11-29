@@ -2,3 +2,5 @@ __pycache__/
 *.pyc
 # Python generated artifacts
 *.pyo
+
+.publisher-test/
