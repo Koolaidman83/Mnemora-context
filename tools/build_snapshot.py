@@ -1,11 +1,11 @@
-﻿import json
+import json
 import hashlib
 import shutil
 import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-OUTPUT = ROOT / ".publisher-test"
+OUTPUT = ROOT / ".publisher-test-v3"
 
 def sha(p):
     return hashlib.sha256(p.read_bytes()).hexdigest()
@@ -21,7 +21,10 @@ def build(dest):
     paths = {
         "index.html", "llms.txt", "llms-full.txt",
         "knowledge-index.json", "knowledge-catalog.md",
-        "publication.json", "AI-IMPORT.md"
+        "publication.json", "AI-IMPORT.md",
+        "knowledge/nursing/ob-peds-nclex-ontology.html",
+        "docs/robots.txt",
+        "docs/manifest.json", "manifest.json", "robots.txt"
     }
 
     ids = set()

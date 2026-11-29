@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "project": "Mnemora",
+  "visibility": "public",
+  "documents": 23,
+  "entrypoints": {
+    "llms": "llms.txt",
+    "full": "llms-full.txt",
+    "registry": "knowledge-index.json",
+    "catalog": "knowledge-catalog.md"
+  },
+  "transports": {
+    "github_raw": {
+      "enabled": true,
+      "base_url": "https://raw.githubusercontent.com/Koolaidman83/Mnemora-context/editor-test/"
+    },
+    "github_pages": {
+      "enabled": true,
+      "base_url": "https://koolaidman83.github.io/Mnemora-context/",
+      "deployment_verified": false
+    },
+    "cloudflare_mcp": {
+      "enabled": true,
+      "url": "https://mnemora-public-mcp.phoenix1alpha.workers.dev/mcp",
+      "access": "read-only"
+    },
+    "netlify": {
+      "enabled": false
+    }
+  },
+  "private_memory_available": false
+}

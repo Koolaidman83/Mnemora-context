@@ -4,3 +4,10 @@ __pycache__/
 *.pyo
 
 .publisher-test/
+.publisher-test-v2/
+.publisher-test-v3/
+.publisher-test*/
+.publisher-releases/
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
