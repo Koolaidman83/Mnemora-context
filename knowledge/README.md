@@ -2,6 +2,7 @@
 
 - [Nursing study architecture](nursing/study-architecture.md)
 - [OB + Peds Final Exam NCLEX Study Guide Ontology](nursing/ob-peds-nclex-ontology.md)
+- [OB + Peds Final Exam NCLEX Study Guide Ontology (HTML)](nursing/ob-peds-nclex-ontology.html)
 - [Assessment-pattern modeling](nursing/assessment-patterns.md)
 - [Prehospital clinical bridging](nursing/prehospital-clinical-bridging.md)
 - [EMS workflow architecture](ems/workflow-architecture.md)

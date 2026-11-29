@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OB + Peds Final Exam NCLEX Study Guide — Ontology</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --panel: #1e293b;
+      --panel-2: #162033;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --ob: #ec4899;
+      --peds: #14b8a6;
+      --cross: #f59e0b;
+      --border: #334155;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      padding: 2rem 1rem 4rem;
+    }
+    .container { max-width: 1080px; margin: 0 auto; }
+    h1, h2, h3 { margin-top: 0; color: #f8fafc; }
+    .meta {
+      display: flex; flex-wrap: wrap; gap: 0.6rem; margin-bottom: 1.5rem;
+    }
+    .badge {
+      background: var(--panel); border: 1px solid var(--border);
+      padding: 0.35rem 0.7rem; border-radius: 999px; font-size: 0.85rem; color: var(--muted);
+    }
+    .badge strong { color: var(--text); }
+    section {
+      background: var(--panel); border: 1px solid var(--border);
+      border-radius: 12px; padding: 1.25rem 1.5rem; margin-bottom: 1.25rem;
+    }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 0.9rem;
+    }
+    .card {
+      background: var(--panel-2); border: 1px solid var(--border);
+      border-radius: 8px; padding: 0.9rem 1rem;
+    }
+    .card-title { font-weight: 700; color: var(--accent); margin-bottom: 0.3rem; }
+    table { width: 100%; border-collapse: collapse; margin-top: 0.5rem; font-size: 0.92rem; }
+    th, td {
+      border: 1px solid var(--border); padding: 0.55rem 0.7rem; text-align: left; vertical-align: top;
+    }
+    th { background: var(--panel-2); color: #e2e8f0; }
+    .tag-ob { color: var(--ob); font-weight: 600; }
+    .tag-peds { color: var(--peds); font-weight: 600; }
+    .tag-cross { color: var(--cross); font-weight: 600; }
+    ul { margin: 0.35rem 0 0; padding-left: 1.2rem; }
+    code {
+      background: rgba(15, 23, 42, 0.7); padding: 0.12rem 0.35rem;
+      border-radius: 4px; color: #7dd3fc; font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>OB + Peds Final Exam NCLEX Study Guide Ontology</h1>
+    <div class="meta">
+      <span class="badge"><strong>Exam:</strong> Monday, Dec 7 (100 items)</span>
+      <span class="badge"><strong>OB:</strong> 52 items</span>
+      <span class="badge"><strong>Peds:</strong> 34 items</span>
+      <span class="badge"><strong>Cross-Cutting:</strong> 14 items</span>
+      <span class="badge"><strong>Source:</strong> Lecture + Silbert-Flagg 9th ed.</span>
+      <span class="badge"><strong>Practice Bank:</strong> 155 items + 7 Worksheets</span>
+    </div>
+
+    <section>
+      <h2>1. Exam Rules &amp; Core Ontology Classes</h2>
+      <p><strong>Exam Rules:</strong> Weighted across 100 items on Monday, Dec 7 (goal: 90+, up to 10 misses). Answer with lecture when lecture and textbook differ; assess before acting unless an active emergency is occurring.</p>
+      <div class="grid">
+        <div class="card">
+          <div class="card-title">ExamBlueprint &amp; ClinicalDomain</div>
+          100-item exam breakdown, target score, rules, and domains (OB/Maternal-Newborn 52, Pediatrics 34, Cross-cutting 14).
+        </div>
+        <div class="card">
+          <div class="card-title">TopicModule &amp; ClinicalEntity</div>
+          Sections 1–23 mapped to lectures, Silbert-Flagg 9th ed., conditions, stages, procedures, and legal/cultural constructs.
+        </div>
+        <div class="card">
+          <div class="card-title">ClinicalFinding &amp; NursingIntervention</div>
+          Signs, labs, and monitoring patterns paired with priority actions, contraindications, red flags, and teaching.
+        </div>
+        <div class="card">
+          <div class="card-title">MedicationEntity &amp; DosageCalculationRule</div>
+          OB, newborn, pediatric, and women's health drugs with antidotes/red flags plus weight-based, IV rate, fluid, diaper output, and Nagele/G-TPAL rules.
+        </div>
+        <div class="card">
+          <div class="card-title">AssessmentArtifact &amp; ProvenanceRecord</div>
+          7 Canvas worksheets, 155 practice questions, 18-day countdown schedule, night-before cheat sheet, answer key rationales, and source provenance.
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>2. Section Taxonomy (Sections 1–23)</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Sections</th>
+            <th>Domain</th>
+            <th>Core Scope &amp; Artifacts</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>1. Normal Pregnancy &amp; Prenatal Care</strong> (11 items)</td>
+            <td><span class="tag-ob">OB / Maternal-Newborn</span></td>
+            <td>Presumptive/probable/positive signs, Nagele's rule, G-TPAL, system adaptations, nutrition/folic acid/iron/caffeine, antenatal tests; Worksheets #1 &amp; #2; Q1.1–1.14.</td>
+          </tr>
+          <tr>
+            <td><strong>2. Complications of Pregnancy</strong> (part of Preg/L&amp;D)</td>
+            <td><span class="tag-ob">OB / Maternal-Newborn</span></td>
+            <td>PROM, GBS, HIV, age/anemia/sickle cell/cardiac, HTN/preeclampsia/HELLP/MgSO4 toxicity, GDM, previa vs. abruptio, miscarriage/ectopic/molar, DIC; Worksheet #6; Q2.1–2.14.</td>
+          </tr>
+          <tr>
+            <td><strong>3. Labor &amp; Delivery + Complications</strong> (6 items)</td>
+            <td><span class="tag-ob">OB / Maternal-Newborn</span></td>
+            <td>4 Ps, true/false labor, ROM/TACO, Stages 1–4, VEAL CHOP/LION, epidural, dystocia/prolapse/rupture/inversion/preterm labor; Worksheets #3, #4, #6; Q3.1–3.10.</td>
+          </tr>
+          <tr>
+            <td><strong>4. Postpartum + PP Complications</strong> (7 items)</td>
+            <td><span class="tag-ob">OB / Maternal-Newborn</span></td>
+            <td>Fundal involution (~1 cm/day), rubra/serosa/alba, BUBBLE-HE, REEDA, Rubin phases, 4 Ts of PPH, hematoma, endometritis, DVT/PE, mastitis, mood disorders; Worksheet #4; Q4.1–4.9.</td>
+          </tr>
+          <tr>
+            <td><strong>5. The Newborn: Healthy &amp; High-Risk</strong> (18 items)</td>
+            <td><span class="tag-ob">OB / Maternal-Newborn</span></td>
+            <td>Apgar, Ballard, vitals/labs, 4 heat-loss modes, jaundice &lt;24h vs. physiologic, caput vs. cephalohematoma, preterm/post-term/SGA/LGA/IDM/RDS/TTN/NEC/sepsis/NAS/FAS, newborn meds; Worksheets #5 &amp; #7; Q5.1–5.16.</td>
+          </tr>
+          <tr>
+            <td><strong>6. Family Planning</strong> (6 items)</td>
+            <td><span class="tag-ob">OB / Ch. 6</span></td>
+            <td>Effectiveness tiers, COCs/ACHES/drug interactions, POP, patch, ring, DMPA, implant, IUD/PAINS, diaphragm/TSS, LAM, emergency contraception, sterilization; Q6.1–6.8.</td>
+          </tr>
+          <tr>
+            <td><strong>7. Women's Health</strong> (4 items)</td>
+            <td><span class="tag-ob">Women's Health</span></td>
+            <td>Fertility drugs/OHSS, PCOS/spironolactone, HRT/alendronate, breast/repro cancers/tamoxifen, Pap prep, internal radiation safety; Q7.1–7.6.</td>
+          </tr>
+          <tr>
+            <td><strong>8–18. Pediatrics</strong> (34 items total)</td>
+            <td><span class="tag-peds">Pediatrics</span></td>
+            <td>G&amp;D/hospitalized child/pain/sedation (4); Respiratory (3); Cardiac (3); Infectious/Immune/vaccines (3); GI (6); Heme (2); Renal/Repro/Endo (3); Neuro/Sensory (2); MSK/Trauma (1+1); Cancer (3); Mandated Reporting/IPV (2).</td>
+          </tr>
+          <tr>
+            <td><strong>19–23. Pharm, Labs/Culture, Alt Format, Schedule &amp; Key</strong></td>
+            <td><span class="tag-cross">Cross-Cutting</span></td>
+            <td>Pharm cards &amp; dosage calc (15 items, Q19.1–19.15); Lab values &amp; cultural care (1 item, Q20.1–20.3); Alternate-format practice (8 items, Q21.1–21.8); 18-day schedule; night-before cheat sheet; answer key &amp; rationales.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>3. Core Semantic Relationships</h2>
+      <ul>
+        <li><code>TopicModule</code> <strong>belongsToDomain</strong> <code>ClinicalDomain</code></li>
+        <li><code>TopicModule</code> <strong>mapsToSource</strong> <code>ProvenanceRecord</code></li>
+        <li><code>ClinicalEntity</code> <strong>hasFinding</strong> <code>ClinicalFinding</code></li>
+        <li><code>ClinicalEntity</code> <strong>requiresIntervention</strong> <code>NursingIntervention</code></li>
+        <li><code>NursingIntervention</code> <strong>contraindicates</strong> <code>ClinicalFinding</code> | <code>ClinicalEntity</code></li>
+        <li><code>MedicationEntity</code> <strong>treatsOrPrevents</strong> <code>ClinicalEntity</code></li>
+        <li><code>MedicationEntity</code> <strong>hasRedFlagOrAntidote</strong> <code>ClinicalFinding</code> | <code>MedicationEntity</code></li>
+        <li><code>DosageCalculationRule</code> <strong>appliesTo</strong> <code>MedicationEntity</code> | <code>ClinicalEntity</code></li>
+        <li><code>AssessmentArtifact</code> <strong>evaluates</strong> <code>TopicModule</code> &amp; <code>ClinicalEntity</code></li>
+      </ul>
+    </section>
+  </div>
+</body>
+</html>
