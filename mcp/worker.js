@@ -96,7 +96,7 @@ async function toolCall(name,args) {
   }
   return {isError:true,content:[{type:'text',text:'Unknown tool'}]};
 }
-export default {
+const legacyWorker = {
   async fetch(request) {
     const url=new URL(request.url);
     if(request.method==='OPTIONS') return new Response(null,{status:204,headers:HEADERS});
@@ -121,5 +121,105 @@ export default {
         default: return json(err(msg.id,-32601,'Method not found'),404);
       }
     } catch(e) {return json(rpc(msg.id,{isError:true,content:[{type:'text',text:'Request failed: '+String(e.message||e)}]}));}
+  }
+};
+
+
+// Mnemora unified intelligence router.
+// Public read-only operations.
+const INTELLIGENCE =
+  "https://mnemora-gateway-v2.phoenix1alpha.workers.dev";
+
+const LEGACY_TOOLS = new Set([
+  "knowledge_list",
+  "knowledge_get",
+  "knowledge_search"
+]);
+
+export default {
+  async fetch(request, env, ctx) {
+    const url = new URL(request.url);
+
+    if (request.method === "OPTIONS") {
+      return legacyWorker.fetch(request);
+    }
+
+    const routed =
+      url.pathname === "/" ||
+      url.pathname === "/mcp" ||
+      url.pathname === "/openapi.json" ||
+      url.pathname.startsWith("/v1/");
+
+    if (!routed) {
+      return legacyWorker.fetch(request);
+    }
+
+    let fallback = url.pathname === "/";
+
+    if (url.pathname === "/mcp" &&
+        request.method === "POST") {
+      try {
+        const msg = await request.clone().json();
+
+        fallback =
+          ["initialize", "ping", "tools/list"]
+            .includes(msg.method) ||
+          (msg.method === "tools/call" &&
+           LEGACY_TOOLS.has(msg.params?.name));
+      } catch {
+        return legacyWorker.fetch(request);
+      }
+    }
+
+    try {
+      const target = INTELLIGENCE +
+        url.pathname + url.search;
+
+      const headers = new Headers(request.headers);
+      headers.delete("Authorization");
+      headers.delete("Cookie");
+      headers.delete("Host");
+
+      const response = await fetch(target, {
+        method: request.method,
+        headers,
+        body: ["GET", "HEAD"].includes(request.method)
+          ? undefined
+          : await request.clone().arrayBuffer(),
+        redirect: "manual"
+      });
+
+      if (response.status >= 500 ||
+          (response.status >= 300 &&
+           response.status < 400)) {
+        throw new Error("Intelligence unavailable");
+      }
+
+      if (url.pathname === "/openapi.json" &&
+          response.ok) {
+        const spec = await response.json();
+        spec.servers = [{url: url.origin}];
+
+        return new Response(JSON.stringify(spec), {
+          headers: response.headers
+        });
+      }
+
+      return response;
+
+    } catch {
+      if (fallback) {
+        return legacyWorker.fetch(request);
+      }
+
+      return new Response(JSON.stringify({
+        error: "Intelligence gateway unavailable"
+      }), {
+        status: 503,
+        headers: {
+          "Content-Type": "application/json"
+        }
+      });
+    }
   }
 };
