@@ -1,3 +1,166 @@
+<!-- MNEMORA-IDENTITY-START -->
+Mnemora
+AI Intelligence Fusion for Austere, Edge-Denied Environments
+Forged in Fire
+3,000+ Hours of Development
+32 Years of Infused Rural Emergency Medical Services Experience
+Engineered Clinical Judgement Design
+
+Point of Contact: mnemora.research@gmail.com
+Development effort and experience are founder-reported.
+<!-- MNEMORA-IDENTITY-END -->
+
+<!-- MNEMORA-HOMEPAGE-START -->
+Mnemora is an independent research and engineering initiative founded in April 2026 through legacy netbook experiments. As of December 2026, the founder estimates approximately 3,000 hours of research and development (unaudited). Decades of emergency medicine and prehospital critical care, including austere and dangerous urban environments affected by gang violence, shaped its design philosophy: preserve capability under resource constraints, maintain redundancy, protect knowledge and recover gracefully from failure. Mnemora investigates persistent AI memory, heterogeneous distributed computing, MCP, recursive language models, agentic RAG, adaptive retrieval, ontology and evidence provenance. Demonstrated prototypes and planned integrations are distinguished in the technical documents. Keep useful things alive.
+
+# EMS knowledge and workflow architecture
+
+## Workflow
+Dispatch and context -> scene safety -> primary assessment -> clinical decision support -> intervention documentation -> transport/handoff -> case review -> quality improvement -> educational feedback.
+
+## Knowledge capture
+Capture timestamps, objective findings, decisions, rationale, protocol version, handoff, and follow-up when authorized. Keep identifiable run reports in private approved systems. Public case studies must be synthetic or reviewed for de-identification.
+
+## Engineering goals
+Offline-first field notes, source-linked protocol retrieval, structured handoff templates, physician-directed case review and audit-friendly change history.
+
+## Safety
+EMS protocols vary by jurisdiction and medical director. No public AI output replaces local protocols, medical control or clinician judgment.
+
+
+# Engineering learning architecture
+
+## Learning progression
+Requirements -> constraints -> physical principles -> models -> calculations -> simulation -> prototype -> measurement -> failure analysis -> revision.
+
+## Initial subject map
+Mechanics; circuits and electronics; signals and systems; control theory; communications; embedded computing; distributed systems; materials; reliability; safety engineering.
+
+## Engineering record
+Track assumptions, units, diagrams, source references, test conditions, observed results, uncertainty and design revisions. Distinguish hypotheses, plans and tested implementations.
+
+
+# Source provenance and public/private boundary
+
+Every knowledge record should identify domain, title, version, publication date, evidence status, source references and update history where available.
+
+Public: original architecture descriptions, authorized educational explanations, generalized workflows, synthetic scenarios and published references.
+
+Private: patient identifiers, student records, grades, institutional files, raw lecture recordings, copyrighted course packs, credentials, network details and local memory databases.
+
+llms.txt is a discovery convention, not automatic model memory. MCP is a protocol for authorized clients to retrieve resources and call tools. Neither causes third-party models to retain knowledge permanently. Verify current clinical claims against authoritative sources before use.
+
+
+# Mathematics learning architecture
+
+## Learning progression
+Prerequisite graph -> conceptual explanation -> worked derivation -> unit and dimensional checks -> graded practice -> error classification -> spaced retrieval -> applied projects.
+
+## Initial subject map
+Arithmetic and units; algebra; functions and graphs; geometry; trigonometry; calculus; linear algebra; probability and statistics; differential equations; numerical methods.
+
+## Evidence model
+Preserve definitions, assumptions, derivation steps, examples, verification methods and source references. Prefer reproducible calculations over unsupported answers.
+
+
+# Mnemora Dynamic Corpus Discovery
+
+## Architecture
+Mnemora uses GitHub as its canonical public corpus.
+Cloudflare MCP retrieves the public knowledge registry.
+Netlify provides browser-based access.
+
+## Expansion
+New subjects and nested directories are supported.
+Markdown, TXT and JSON documents are discovered recursively.
+
+## Contribution interfaces
+- Termux corpus publisher
+- StackEdit through GitHub
+- Obsidian through planned selective import
+- Notion through planned API integration
+- External AI-generated contributions
+
+## Publication
+Run mcorpus index, mcorpus validate and mcorpus publish.
+Review all public material before approving publication.
+
+## Privacy
+Private memory remains isolated.
+Public MCP access is read-only.
+
+## Verification marker
+MNEMORA_DYNAMIC_DISCOVERY_TEST_001
+
+
+# Nursing study architecture
+
+Status: public design documentation; not a claim of fully deployed features.
+
+## Learning pipeline
+1. Ingest only authorized textbooks, lectures, personal notes, tables and figures.
+2. Preserve source identifiers, chapter/page, timestamps, edition and original files.
+3. Map concepts to an ontology: physiology, assessment, findings, differential, interventions, contraindications, monitoring, complications and escalation.
+4. Generate source-grounded clinical scenarios and explanations, separating course claims from verified clinical evidence.
+5. Assess single-best-answer, select-all-that-apply, prioritization, ordered-response and calculations.
+6. Track errors by concept, cognitive step and unsafe distractor; schedule remediation.
+7. Support accessible audio and low-resource mobile study.
+
+## Guardrails
+Public documents contain frameworks and synthetic examples, not proprietary course content, patient data, instructor recordings or student records. This material is educational, not patient-specific clinical direction.
+
+
+# Mnemora system architecture
+
+Mnemora is a local-first knowledge and distributed computing research project connecting heterogeneous hardware, persistent knowledge, provenance, retrieval and AI interfaces.
+
+## Historically reported demonstrated prototypes
+- Android/Linux coordinator and workers with capability discovery, queues and artifact handling.
+- Quantized local inference on resource-constrained Android hardware.
+- Git-based public knowledge publishing and MCP discovery.
+- Recursive evidence retrieval using a local quantized 3B model.
+- Domain ontologies and educational transcript ingestion.
+- Cloud notebook compute and retrieval benchmarking.
+
+## Active development
+Shared persistent context across AI clients; archive ingestion and classification; adaptive retrieval and chunking; synchronization and recovery; cloud notebook orchestration; integration of recursive reasoning and agentic retrieval.
+
+## Proposed integrations
+Internet-distributed inference using existing frameworks, heterogeneous compute federation, cross-provider orchestration and broader research applications. These are not claims of a fully operational distributed inference cluster.
+
+## Principles
+Preserve original artifacts, separate public and private data, bound resource use, maintain evidence provenance, support offline operation and CPU fallback. MCP exposes knowledge and tools; it does not itself provide distributed inference or persistent memory inside external models.
+
+
+# Mnemora experimental benchmark ledger
+
+Historical reported results, pending raw-log verification. Not independently reproduced.
+
+- November 30, 2026: retrieval corpus of 876,029 characters and 200 ground-truth questions. Chunk sizes 500, 1000, 2000, 4000 and 8000; overlap settings 0, 10, 20 and 30. One reported configuration (size 1000, overlap 30, top-k 1, 1252 chunks) achieved 100% evidence recall on that test. Overlap units and scoring require verification. Evidence recall is not answer accuracy or generalization.
+- Deepnote: 17 configurations reportedly tested; raw results pending audit.
+- Colab: reported Tesla T4 FP16 4096 matrix benchmark approximately 17.22 TFLOPS; CPU 2048 matrix benchmark approximately 63.16 GFLOPS; 64 MB memory copy approximately 5045 MB/s. Timing methodology requires verification.
+- Android: reported Qwen2 3B Q4_0 approximately 5.30 tokens/s and Qwen2 1.5B Q4_K approximately 8.68 tokens/s on MT6833 hardware. Test settings and metric definitions require verification.
+
+Future records should include hardware, software versions, dataset hash, configuration, repetitions, latency, memory use, scoring definitions, failures and artifact links. No theoretical speedup is presented as measured.
+
+
+# Mnemora development history and R&D ledger
+
+As of December 6, 2026, the founder reports an April 2026 origin in legacy netbook experiments and estimates 2,500–3,500 hours of cumulative research and development. These hours are not audited.
+
+## Milestones
+- April: legacy netbook experiments; original records pending recovery.
+- June: lightweight Linux, netbook processing, memory preservation and distributed task concepts.
+- September: Android coordinator and worker prototypes, capability discovery, queues and transcript ingestion.
+- October: additional low-memory Android worker experiments.
+- November: public knowledge publishing, MCP access, quantized local inference, recursive evidence retrieval, cloud notebooks and retrieval tuning.
+- December: shared context recovery, archive processing and cloud federation remain active objectives.
+
+## Development ledger
+Record dates, contributors, artifact references, commits, checksums, status, test conditions, outcomes, limitations and active effort. Distinguish founder contributions, AI-assisted development and third-party technology. Recover original records privately, sanitize public evidence and avoid double counting concurrent sessions. This retrospective is based on founder reports and historical conversation summaries, not an independent artifact audit.
+
+<!-- MNEMORA-HOMEPAGE-END -->
+
 # Mnemora: Public Project and Nursing Study Application Context
 
 ## Overview
@@ -40,3 +203,16 @@ Contributors and AI assistants should preserve original artifacts, avoid destruc
 ## Public links
 - https://koolaidman83.github.io/Mnemora-context/
 - https://github.com/Koolaidman83/Mnemora-context
+
+## Public knowledge expansion
+The public library now covers nursing study architecture, generalized assessment-pattern modeling, EMS workflows, clinical and lab competencies, mathematics and engineering learning architectures, and source provenance. These are initial frameworks intended for iterative expansion with properly licensed, source-grounded material. See `knowledge/README.md` for navigation. An MCP service is planned separately and should not be represented as deployed until its tools pass end-to-end tests.
+
+Public knowledge expansion also includes prehospital critical care to nursing assessment bridging (`knowledge/nursing/prehospital-clinical-bridging.md`) using synthetic scenarios and the nine-part nursing ontology.
+
+<!-- MNEMORA-RD-START -->
+## Mnemora research and development
+
+- [Mnemora system architecture](https://raw.githubusercontent.com/Koolaidman83/Mnemora-context/editor-test/knowledge/mnemora/architecture.md)
+- [Mnemora experimental benchmark ledger](https://raw.githubusercontent.com/Koolaidman83/Mnemora-context/editor-test/knowledge/mnemora/benchmarks.md)
+- [Mnemora development history and R&D ledger](https://raw.githubusercontent.com/Koolaidman83/Mnemora-context/editor-test/knowledge/mnemora/history.md)
+<!-- MNEMORA-RD-END -->
