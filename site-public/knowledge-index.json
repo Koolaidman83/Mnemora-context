@@ -210,7 +210,7 @@
       "id": "llms.full",
       "category": ".",
       "visibility": "public",
-      "sha256": "a3989b18adf043168d2604d78761968067c2e61164d54d7ad6595ff92cca166f"
+      "sha256": "7ab3f318c1b0d1288b32b6754b9f207f98eac44b848addfb79685e4582f5c2ea"
     },
     {
       "title": "AI Index",
@@ -220,7 +220,7 @@
       "id": "llms",
       "category": ".",
       "visibility": "public",
-      "sha256": "6f377319ff1b70d7fdbdb0eb465a01b3593f086dff37885c8b431506a562b48a"
+      "sha256": "a3a8b35dd5721d774b8f5865aad4f2d7e7483325475d1fe9e3871895bb220c63"
     },
     {
       "id": "mnemora.architecture",

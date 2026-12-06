@@ -1,3 +1,15 @@
+<!-- MNEMORA-IDENTITY-START -->
+Mnemora
+AI Intelligence Fusion for Austere, Edge-Denied Environments
+Forged in Fire
+3,000+ Hours of Development
+32 Years of Infused Rural Emergency Medical Services Experience
+Engineered Clinical Judgement Design
+
+Point of Contact: mnemora.research@gmail.com
+Development effort and experience are founder-reported.
+<!-- MNEMORA-IDENTITY-END -->
+
 <!-- MNEMORA-HOMEPAGE-START -->
 Mnemora is an independent research and engineering initiative founded in April 2026 through legacy netbook experiments. As of December 2026, the founder estimates approximately 3,000 hours of research and development (unaudited). Decades of emergency medicine and prehospital critical care, including austere and dangerous urban environments affected by gang violence, shaped its design philosophy: preserve capability under resource constraints, maintain redundancy, protect knowledge and recover gracefully from failure. Mnemora investigates persistent AI memory, heterogeneous distributed computing, MCP, recursive language models, agentic RAG, adaptive retrieval, ontology and evidence provenance. Demonstrated prototypes and planned integrations are distinguished in the technical documents. Keep useful things alive.
 
