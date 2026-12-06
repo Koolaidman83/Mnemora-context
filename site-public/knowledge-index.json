@@ -10,7 +10,7 @@
       "id": "index",
       "category": "knowledge",
       "visibility": "public",
-      "sha256": "7999ebfe114b865269a015bcaf3b9505a1fc5eaff8f43ee7a27a034a14dc6af8"
+      "sha256": "a5c4dab9f7f76474cb438454a8924ad7391ef3b29a884d13285ae626119e6c84"
     },
     {
       "title": "Clinical",
@@ -210,7 +210,7 @@
       "id": "llms.full",
       "category": ".",
       "visibility": "public",
-      "sha256": "2018b7a4ed69cccd0fe67486ffde74ef66e48d21706403e92c894290b886321b"
+      "sha256": "a3989b18adf043168d2604d78761968067c2e61164d54d7ad6595ff92cca166f"
     },
     {
       "title": "AI Index",
@@ -220,12 +220,12 @@
       "id": "llms",
       "category": ".",
       "visibility": "public",
-      "sha256": "7437e2db368c9142fb28c2222f76c75715648c7bc924c5e51c78ced17219835b"
+      "sha256": "6f377319ff1b70d7fdbdb0eb465a01b3593f086dff37885c8b431506a562b48a"
     },
     {
       "id": "mnemora.architecture",
-      "title": "Mnemora system architecture",
       "path": "knowledge/mnemora/architecture.md",
+      "title": "Mnemora system architecture",
       "description": "Mnemora system architecture",
       "category": "knowledge/mnemora",
       "visibility": "public",
@@ -234,8 +234,8 @@
     },
     {
       "id": "mnemora.benchmarks",
-      "title": "Mnemora experimental benchmark ledger",
       "path": "knowledge/mnemora/benchmarks.md",
+      "title": "Mnemora experimental benchmark ledger",
       "description": "Mnemora experimental benchmark ledger",
       "category": "knowledge/mnemora",
       "visibility": "public",
@@ -244,8 +244,8 @@
     },
     {
       "id": "mnemora.history",
-      "title": "Mnemora development history and R&D ledger",
       "path": "knowledge/mnemora/history.md",
+      "title": "Mnemora development history and R&D ledger",
       "description": "Mnemora development history and R&D ledger",
       "category": "knowledge/mnemora",
       "visibility": "public",
