@@ -210,7 +210,7 @@
       "id": "llms.full",
       "category": ".",
       "visibility": "public",
-      "sha256": "6bb1130e425a11ac2ca1d1c9e36c595c7f23ef25f10b8c2fe62efe2fb59ea094"
+      "sha256": "2018b7a4ed69cccd0fe67486ffde74ef66e48d21706403e92c894290b886321b"
     },
     {
       "title": "AI Index",
@@ -220,7 +220,37 @@
       "id": "llms",
       "category": ".",
       "visibility": "public",
-      "sha256": "532d15d33c67a79affa1c53a60357b1cc5a0f9c8ae6b4d572f59ed5c0804b1db"
+      "sha256": "7437e2db368c9142fb28c2222f76c75715648c7bc924c5e51c78ced17219835b"
+    },
+    {
+      "id": "mnemora.architecture",
+      "title": "Mnemora system architecture",
+      "path": "knowledge/mnemora/architecture.md",
+      "description": "Mnemora system architecture",
+      "category": "knowledge/mnemora",
+      "visibility": "public",
+      "url": "https://raw.githubusercontent.com/Koolaidman83/Mnemora-context/editor-test/knowledge/mnemora/architecture.md",
+      "sha256": "646e53a70c5d2156cffaa659f89bebed3030078b39d6199d9c28b58f967611b3"
+    },
+    {
+      "id": "mnemora.benchmarks",
+      "title": "Mnemora experimental benchmark ledger",
+      "path": "knowledge/mnemora/benchmarks.md",
+      "description": "Mnemora experimental benchmark ledger",
+      "category": "knowledge/mnemora",
+      "visibility": "public",
+      "url": "https://raw.githubusercontent.com/Koolaidman83/Mnemora-context/editor-test/knowledge/mnemora/benchmarks.md",
+      "sha256": "d556e5beed34fe218fbd195d7102b651efe0881b242dd470f97520412662f07a"
+    },
+    {
+      "id": "mnemora.history",
+      "title": "Mnemora development history and R&D ledger",
+      "path": "knowledge/mnemora/history.md",
+      "description": "Mnemora development history and R&D ledger",
+      "category": "knowledge/mnemora",
+      "visibility": "public",
+      "url": "https://raw.githubusercontent.com/Koolaidman83/Mnemora-context/editor-test/knowledge/mnemora/history.md",
+      "sha256": "1145335980d385cbb0b00aa770bfbe7351d86109e59813023a73b0e927dbb1ba"
     }
   ]
 }

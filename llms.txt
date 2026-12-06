@@ -65,3 +65,11 @@ These are published frameworks, not private source material. llms.txt does not a
 - [AI & Memory](https://raw.githubusercontent.com/Koolaidman83/Mnemora-context/editor-test/llms-full.txt)
 - [AI Index](https://raw.githubusercontent.com/Koolaidman83/Mnemora-context/editor-test/llms.txt)
 <!-- MNEMORA-CATALOG-END -->
+
+<!-- MNEMORA-RD-START -->
+## Mnemora research and development
+
+- [Mnemora system architecture](https://raw.githubusercontent.com/Koolaidman83/Mnemora-context/editor-test/knowledge/mnemora/architecture.md)
+- [Mnemora experimental benchmark ledger](https://raw.githubusercontent.com/Koolaidman83/Mnemora-context/editor-test/knowledge/mnemora/benchmarks.md)
+- [Mnemora development history and R&D ledger](https://raw.githubusercontent.com/Koolaidman83/Mnemora-context/editor-test/knowledge/mnemora/history.md)
+<!-- MNEMORA-RD-END -->
