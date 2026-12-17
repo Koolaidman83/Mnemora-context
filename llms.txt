@@ -116,3 +116,13 @@ These are published frameworks, not private source material. llms.txt does not a
 - [Mnemora experimental benchmark ledger](https://raw.githubusercontent.com/Koolaidman83/Mnemora-context/editor-test/knowledge/mnemora/benchmarks.md)
 - [Mnemora development history and R&D ledger](https://raw.githubusercontent.com/Koolaidman83/Mnemora-context/editor-test/knowledge/mnemora/history.md)
 <!-- MNEMORA-RD-END -->
+
+<!-- MNEMORA-RESEARCH-CATALOG-START -->
+## Research benchmarks and decimal-style master catalog (2026-12-16)
+- Transwarp: **191.878×** historical LG Sunrise ARMv7 end-to-end 16 MiB CRC workload (67,829 → 353.5 ms; 22 J1024 rounds). Not LLM inference speedup.
+- Controlled RLM 49.68 s; agentic v1 54.86 s; agentic v0.2 18.94 s (historical runs; not matched accuracy controls).
+- Founder-reported RLM 20× and 44×: original paired evidence still being recovered.
+- [Benchmark ledger](https://github.com/Koolaidman83/Mnemora-context/blob/main/knowledge/mnemora/benchmarks.md)
+- [Public master catalog (JSON)](https://koolaidman83.github.io/Mnemora-context/knowledge/mnemora/master-catalog.json)
+- Combined journal/RLM/RAG/MCP/layer and weight swapping: experimental design, no combined speedup measured yet.
+<!-- MNEMORA-RESEARCH-CATALOG-END -->

@@ -42,3 +42,7 @@ Mnemora is an independent research and engineering initiative founded in April 2
 <!-- MNEMORA-HOMEPAGE-END -->
 
 # Mnemora-context
+
+## Research benchmark highlight
+
+**191.878× Transwarp — LG Sunrise ARMv7**: 67,829 ms vs 353.5 ms pooled median across 22 J1024 rounds on a 16 MiB CRC workload. Historical end-to-end storage/dispatch ratio, not LLM inference. Controlled RLM 49.68 s; agentic v1 54.86 s; agentic v0.2 18.94 s; original 20× and 44× RLM leads remain founder-reported pending paired records. See [benchmark ledger](knowledge/mnemora/benchmarks.md), [public master catalog](knowledge/mnemora/master-catalog.json), and [GitHub Pages](https://koolaidman83.github.io/Mnemora-context/).
