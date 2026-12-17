@@ -1,0 +1,212 @@
+{
+  "schema": "mnemora.catalog.v1",
+  "edition": "2026-12-16",
+  "scope": "public research catalog; private source locators omitted",
+  "classification": "Mnemora decimal-style subject classification (not official Dewey Decimal)",
+  "classes": {
+    "100": "Transwarp: journaling, storage and recovery",
+    "200": "Recursive language models and orchestration",
+    "300": "RAG, search and evidence verification",
+    "400": "MCP and interoperability",
+    "500": "Inference, model layers and weight streaming",
+    "600": "Hardware, Fabric, Sunrise and deployment",
+    "700": "Ontology, memory and knowledge representation",
+    "800": "Applied domains and education",
+    "900": "Research history, archives and experimental records",
+    "000": "Catalog, provenance and integrity"
+  },
+  "record_id_policy": "Stable numeric class.record IDs; never reuse IDs. Append versions and tags; evidence status is mandatory. Private source mapping stays in owner-only archive.",
+  "records": [
+    {
+      "id": "100.001",
+      "title": "Transwarp J1024 — original LG Sunrise benchmark",
+      "tags": [
+        "transwarp",
+        "j1024",
+        "191.878x",
+        "sunrise",
+        "armv7",
+        "journal",
+        "crc",
+        "jitter"
+      ],
+      "status": "historical primary terminal captures; retrospective pooled ratio; not independently reproduced on original device",
+      "metrics": {
+        "baseline_ms": 67829,
+        "pooled_median_ms": 353.5,
+        "ratio": 191.878,
+        "objects": 4096,
+        "object_bytes": 4096,
+        "rounds": 22,
+        "seven_round_median_ms": 349,
+        "fifteen_round_median_ms": 360
+      },
+      "notes": "Persistent packed journaled worker versus per-object process launches; not a model inference multiplier."
+    },
+    {
+      "id": "100.002",
+      "title": "Transwarp Overhead, Window and Journal V1",
+      "tags": [
+        "transwarp",
+        "crc",
+        "checkpoint",
+        "resume",
+        "window",
+        "journal"
+      ],
+      "status": "historical terminal captures",
+      "metrics": {
+        "persistent_loose_ms": 8366,
+        "window_buffered_C1024_ms": 439,
+        "window_same_run_reference_ms": 2715,
+        "warm_sequential_crc_floor_ms": 262,
+        "warm_read_ms": 134
+      },
+      "notes": "262 ms is a time, not proof of 262×. Window and journal runs differ; do not combine ratios."
+    },
+    {
+      "id": "200.001",
+      "title": "Controlled RLM — Qwen2.5-Coder-3B-Instruct Q4_K_M",
+      "tags": [
+        "rlm",
+        "controlled",
+        "qwen",
+        "grounding",
+        "benchmark"
+      ],
+      "status": "historical terminal capture",
+      "metrics": {
+        "elapsed_s": 49.68,
+        "model_calls": 4,
+        "verified": 14,
+        "rejected": 6
+      }
+    },
+    {
+      "id": "200.002",
+      "title": "Agentic RAG/RLM v1 and v0.2",
+      "tags": [
+        "rlm",
+        "agentic-rag",
+        "mcp",
+        "cache",
+        "qwen",
+        "benchmark"
+      ],
+      "status": "historical terminal captures; elapsed comparison only",
+      "metrics": {
+        "v1_s": 54.86,
+        "v02_s": 18.94,
+        "elapsed_ratio": 2.897,
+        "v1_calls": 5,
+        "v02_calls": 3,
+        "v1_verified": 8,
+        "v02_verified": 8,
+        "v1_rejected": 4,
+        "v02_rejected": 3,
+        "v1_prompt_tokens": 1226,
+        "v1_output_tokens": 299,
+        "v02_prompt_tokens": 621,
+        "v02_output_tokens": 57,
+        "v02_cache_hits": 2,
+        "v02_mcp_calls": 11
+      },
+      "notes": "Equal count of verified entries does not establish equal answer quality; not a controlled speedup."
+    },
+    {
+      "id": "200.003",
+      "title": "Historical RLM 20× and 44× leads",
+      "tags": [
+        "rlm",
+        "20x",
+        "44x",
+        "historical-recovery"
+      ],
+      "status": "founder-reported; original paired timings not yet recovered",
+      "metrics": {
+        "reported_ratios": [
+          20,
+          44
+        ]
+      },
+      "notes": "Preserved as distinct founder-reported historical results; not independently validated."
+    },
+    {
+      "id": "300.001",
+      "title": "Colab corpus retrieval sweep",
+      "tags": [
+        "rag",
+        "colab",
+        "recall",
+        "chunking"
+      ],
+      "status": "historically reported synthetic evidence-recall benchmark",
+      "metrics": {
+        "corpus_characters": 876029,
+        "questions": 200,
+        "chunk_size": 1000,
+        "overlap_setting": 30,
+        "top_k": 1,
+        "evidence_recall_percent": 100
+      },
+      "notes": "Overlap units and scoring need source confirmation; evidence recall is not answer accuracy."
+    },
+    {
+      "id": "300.002",
+      "title": "Deepnote synthetic retrieval and Transwarp profile",
+      "tags": [
+        "deepnote",
+        "rag",
+        "transwarp",
+        "compression",
+        "prefetch"
+      ],
+      "status": "recovered notebook output; synthetic workload",
+      "metrics": {
+        "tests": 200,
+        "retrieval_chunk_size": 500,
+        "overlap_setting": 10,
+        "top_k": 1,
+        "evidence_recall_percent": 100,
+        "transwarp_block_bytes": 262144,
+        "workers": 4,
+        "prefetch_depth": 8,
+        "zlib_level": 1,
+        "synthetic_mbps": 521.69,
+        "integrity": true
+      }
+    },
+    {
+      "id": "500.001",
+      "title": "Combined Transwarp + controlled RLM + agentic RAG + MCP + layer/weight swapping — Colab",
+      "tags": [
+        "colab",
+        "transwarp",
+        "rlm",
+        "agentic-rag",
+        "mcp",
+        "weight-swapping",
+        "layer-swapping",
+        "accelerate",
+        "journal",
+        "no-loss-context"
+      ],
+      "status": "experiment design; syntax and isolated scripted fixtures checked, no live model or combined throughput measurement",
+      "notes": "Compare resident, CPU/disk offload and disk with asynchronous read-ahead on the same model/tasks. Preserve journal, source spans, prompts, exact outputs, cache hits, latency, memory and resume records; require matched evidence quality and model identity. No claimed combined multiplier."
+    },
+    {
+      "id": "600.001",
+      "title": "Legacy device and runtime registry",
+      "tags": [
+        "sunrise",
+        "lucy",
+        "aurora",
+        "fabric",
+        "hardware",
+        "registry"
+      ],
+      "status": "original-source registry privately preserved; runtime/deployment status varies",
+      "notes": "Keep exact versions distinct; no deployment or device execution authorized here."
+    }
+  ]
+}
